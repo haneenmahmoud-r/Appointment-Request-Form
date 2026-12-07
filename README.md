@@ -22,5 +22,4 @@ The project allows users to fill out an appointment request form through a clean
 4. Start using the appointment request form.
 
 ## Screenshot
-![appointment-form.png]
-
+![Appointment Request Form](appointment-form.png)
